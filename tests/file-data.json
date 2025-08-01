@@ -1,0 +1,42 @@
+[
+  {
+    "sort": "Price (Low - High)",
+    "priceMin": 1,
+    "priceMax": 100,
+    "search": "Hammer",
+    "categories": ["Hammer"],
+    "brands": ["Brand name 1"]
+  },
+  {
+    "sort": "Price (High - Low)",
+    "priceMin": 50,
+    "priceMax": 200,
+    "search": "Drill",
+    "categories": ["Drill", "Saw"],
+    "brands": ["Brand name 2"]
+  },
+  {
+    "sort": "Name (A - Z)",
+    "priceMin": 20,
+    "priceMax": 150,
+    "search": "",
+    "categories": ["Screwdriver", "Pliers"],
+    "brands": []
+  },
+  {
+    "sort": "Name (Z - A)",
+    "priceMin": 1,
+    "priceMax": 200,
+    "search": "Tool",
+    "categories": ["Other"],
+    "brands": ["Brand name 1", "Brand name 2"]
+  },
+  {
+    "sort": "Price (Low - High)",
+    "priceMin": 30,
+    "priceMax": 80,
+    "search": "",
+    "categories": ["Grinder", "Sander"],
+    "brands": []
+  }
+]
